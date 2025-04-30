@@ -3,6 +3,7 @@
 Welcome to **Linphone Setup Guide**, where we setup your router to allow your mobile phone to call cisco IP Phone.
 
 ---
+[![GitHub Stars](https://img.shields.io/github/stars/yyynnot/Take-Home-Lab.svg?style=social)](https://github.com/yyynnot/Take-Home-Lab/stargazers)
 
 ## 📚 Prerequisites
 
