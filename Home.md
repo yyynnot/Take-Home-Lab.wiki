@@ -347,5 +347,5 @@ conf t
     codec g711ulaw
 ```
 ---
->Use the SIP Guide below to learn how to make calls to the IP phone from your mobile device.<br>
-**[Access the SIP Guide](https://github.com/yyynnot/Take-Home-Lab/wiki/Linphone)**
+>Use the Linphone Guide below to learn how to call the IP phone from your mobile device.<br>
+**[Access the Linphone Guide](https://github.com/yyynnot/Take-Home-Lab/wiki/Linphone)**
