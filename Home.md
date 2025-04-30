@@ -310,29 +310,38 @@ application
 After configuring IVR dial `2869` for automated response
 
 ## 📱 Task 10 - Cellphone to IP Phone Connection
+Configure SIP settings to enable communication between mobile phones and IP phones.
 > First we need the mac address of your mobile phone
 
 **For Android Devices:** <br><br>
-Go to **Settings > My Phone/About Phone**<br>
-<img><br>
-Scroll down and click on **More Information**
-<img><br>
-Select **Phone Information** and you can find your **WIFI MAC address**
-<img><br>
 
+Go to **Settings > My Phone/About Phone**<br><br>
+<img src=https://github.com/user-attachments/assets/a7f9c11f-e2b5-4125-bd8a-c7382bfed1f0 height=700>
+<br><br>
 
+Scroll down and click on **More Information**<br><br>
+<img src=https://github.com/user-attachments/assets/fc4accae-0248-40d2-8f14-d5f727a53d86 height=700>
+<br><br>
+
+Select **Phone Information**<br><br>
+<img src=https://github.com/user-attachments/assets/ebea13b0-9e1a-473b-88ac-e39e3bb2e294 width=350>
+<br><br>
+
+Scroll down and find **Wi-Fi MAC address**<br><br>
+<img src=https://github.com/user-attachments/assets/60f09e52-9263-4f4c-ab40-e00f54b7af6f height=700>
+---
 
 **For Apple Devices:** <br><br>
-Go to **Settings > My Phone/About Phone**<br>
-<img><br>
-Scroll down and click on **More Information**
-<img><br>
-Select **Phone Information** and you can find your **WIFI MAC address**
-<img><br>
+Go to **Settings > General**<br><br>
+<img src=https://github.com/user-attachments/assets/8c401a8f-4a69-4e4d-90e4-7dcfcfb8c298 height=700>
 
+Click **About**<br><br>
+<img src=https://github.com/user-attachments/assets/78c80cc8-d23c-4554-8ac2-75e9bc743007 height=700>
+<br><br>
 
-
-Configure SIP settings to enable communication between mobile phones and IP phones.
+Scroll down and you will see **WIFI Address** that is your MAC address<br><br>
+<img src=https://github.com/user-attachments/assets/54774a12-40c3-4f99-8aab-79127d8661bb height=700>
+<br><br>
 >Edit the config below and input your phone MAC address
 ```
 conf t
