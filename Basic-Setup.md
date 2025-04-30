@@ -21,3 +21,15 @@ Click `Ethernet > Properties > Internet Protocol Version 4 (TCP/IPv4)` <br> <br>
 `Default gateway: 10.28.1.1` <br> <br>
 ![{8C145EC3-58B3-4CC6-B4C7-BE4006522C41}](https://github.com/user-attachments/assets/ac2f22e3-defc-4f2e-9bc0-9df24f51b7c4)
 
+## Download Linphone
+**For Android:** <br><br>
+Go to `Playstore` and search `Linphone` and install it <br><br>
+<img src=https://github.com/user-attachments/assets/d936482b-eeca-4a81-8acc-c89b936d89a7 height=700>
+
+**For IoS/Apple:**<br><br>
+Go to `App store` and search `Linphone and install it <br><br>
+<img src=https://github.com/user-attachments/assets/6565a602-1bdc-4336-8c05-ce7457b8d31f height=700>
+
+---
+Proceed to [**Take Home Lab Configuration**](https://github.com/yyynnot/Take-Home-Lab/wiki#%EF%B8%8F-task-1-setup--cable-management)
+
