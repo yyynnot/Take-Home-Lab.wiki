@@ -4,7 +4,7 @@
 
 Before configuring your devices, ensure all hardware is connected correctly. Refer to the Cabling Instructions PDF for step-by-step guidance on connecting IP Phones, Cameras, and Wireless APs to the appropriate ports. Once everything is set up, power on the devices and proceed with the configuration.
 
-[Basic Setup](BasicSetup.md)
+[Basic Setup](https://github.com/yyynnot/Take-Home-Lab/wiki/Basic-Setup)
 
 ## 🔧 Task 2: Access console using SecureCRT
 Open SecureCRT and click the quick connect button 
