@@ -1,4 +1,4 @@
-# Take Home Labs Configuration
+# Rivan Home Labs Configuration
 
 ## 🛠️ Task 1: Setup & Cable Management
 
