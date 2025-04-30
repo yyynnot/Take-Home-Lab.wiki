@@ -1,4 +1,8 @@
 # Rivan Home Labs Configuration
+A step-by-step guide for setting up and configuring a home lab network, including IP phones, access points, security cameras, and automation scripts.
+
+---
+
 [![GitHub Stars](https://img.shields.io/github/stars/yyynnot/Take-Home-Lab.svg?style=social)](https://github.com/yyynnot/Take-Home-Lab/stargazers)
 
 ## 🛠️ Task 1: Setup & Cable Management
