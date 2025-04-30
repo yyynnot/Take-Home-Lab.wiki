@@ -337,6 +337,5 @@ conf t
     username 2823 password 2823
     codec g711ulaw
 ```
----
-Use this SIP Guide to dial or call the IP phone from your mobile device.<br>
+>Use this SIP Guide to dial or call the IP phone from your mobile device.<br>
 **[SIP Guide](https://github.com/yyynnot/Take-Home-Lab/wiki/Linphone)**
