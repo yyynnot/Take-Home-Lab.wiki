@@ -1,15 +1,19 @@
 # Basic Setup for Take Home Labs
 
+## 🔌 Task 1 - Device Configuration and Connection Setup
+Below is a diagram showing the connection setup:
+
 ![{5802C41E-B0D1-43ED-A2B7-9B83F70A6C26}](https://github.com/user-attachments/assets/1f579574-5384-4dbb-9df6-c0973ae0af26)
 
+This table provides a detailed overview of the devices connected to the router along with their respective ports, device types, and descriptions.
+| Switch Port | Device Type     | Description        | Image                                |
+|-------------|-----------------|--------------------|--------------------------------------|
+| 0/1/1       | IP Phone        | Cisco IP Phone     | <img src="https://github.com/user-attachments/assets/86502828-cd0f-484c-916d-636870ab9a11" width="150" height="100"> |
+| 0/1/3       | IP Camera       | Security Camera    | <img src="https://github.com/user-attachments/assets/69434466-979c-4488-8c11-e1983d3d108b" width="150" height="100"> |
+| 0/1/5       | Access Point    | Wireless AP        | <img src="https://github.com/user-attachments/assets/58fbc216-ae27-401b-891d-1239e80b4a95" width="150" height="100"> |
+| 0/1/7       | PC              | UDP Cable to PC    | <img src="https://github.com/user-attachments/assets/4f45d0d8-6544-4692-a042-7e89f30f1350" width="150" height="100"> |
+| Console     | Console Cable   | Console Cable to PC| <img src="https://github.com/user-attachments/assets/d130f8b7-338d-462f-86c1-c9cf659e95d7" width="150" height="100"> |
 
-| Switch Port | Device Type | Description       |
-|-------------|-------------|-------------------|
-| 0/1/1      | Telephony   | Cisco IP Phone    |
-| 0/1/3      | Camera      | Security Camera   |
-| 0/1/5      | Access Point| Wireless AP       |
-| 0/1/7      | PC          | Workstation       |
-| Console    | Console Cable to PC| Console Cable|
 
 ## Change your Windows PC Ethernet IP manually
 `Win + R` to open run command and enter `ncpa.cpl` then enter <br><br>
