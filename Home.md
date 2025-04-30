@@ -8,15 +8,15 @@ Before configuring your devices, ensure all hardware is connected correctly. Ref
 
 ## 🔧 Task 2: Access console using SecureCRT
 Open SecureCRT and click the quick connect button 
-<br>
+<br><br>
 <img src=https://github.com/user-attachments/assets/b9db7d7d-1623-4759-b294-cb7664901495 width="400">
-<br>
+<br><br>
 Select `Serial` as Protocol
-<br>
+<br><br>
 <img src=https://github.com/user-attachments/assets/64ec6f89-c5af-462a-a041-e8106efa2cfe width="400">
-<br>
+<br><br>
 For Port select the `USB-SERIAL` and `9600` Baud rate
-<br>
+<br><br>
 ![image](https://github.com/user-attachments/assets/8813ba8d-b855-46e1-b7c8-7121ee029112)
 
 ## ⚡ Task 3: Check Power Inline Status
@@ -26,9 +26,7 @@ Use the `show power inline` command to check the power status of each port. This
 ```
 show power inline
 ```
-
-### Example Output:
-
+**Example Output:**
 ```
 CallCenter-28#
 PowerSupply   SlotNum.   Maximum   Allocated       Status
@@ -47,16 +45,9 @@ Fa0/1/6     auto     Unknown  Off        0.000 Watts
 Fa0/1/7     auto     Unknown  Off        0.000 Watts
 ```
 ## 🌐 Task 4: VLAN Checking and Configuration
-
-**📌 Objective**
-
-To understand the purpose of VLANs in enterprise and home network environments, and perform VLAN creation and verification using Cisco CLI commands.
-
----
-
 **💡 Why Do Companies Need VLANs?**
+>Virtual LANs (VLANs) allow organizations to segment a physical network into multiple logical networks. <br>
 
-> **Virtual LANs (VLANs)** allow organizations to segment a physical network into multiple logical networks.  
 This improves:
 - **Security** – Isolates sensitive data traffic (e.g., VoIP or video streams)
 - **Performance** – Reduces broadcast domains, improving network efficiency
@@ -79,7 +70,7 @@ name RIVANVOIP
 end
 show vlan-switch
 ```
-Output: <br>
+Output: <br><br>
 ![{4BDFCEDC-7687-4E9D-BF20-47B11402F62A}](https://github.com/user-attachments/assets/2f87713b-3373-4746-8546-a0c390f12e6e)
 
 
@@ -103,7 +94,7 @@ interface FastEthernet0/1/7
 end
 show vlan-switch
 ```
-Output: <br>
+Output: <br><br>
 ![{A37D31FC-C077-43CB-B2D9-B351CDE2ADC5}](https://github.com/user-attachments/assets/23b1109c-6970-4dd5-ba00-3d11f95373df)
 
 
@@ -138,7 +129,7 @@ Int Vlan 100
 end
 show ip interface brief
 ```
-Output: <br>
+Output: <br><br>
 ![{E1245459-4A41-4E80-ACD2-EFDA11F5B58D}](https://github.com/user-attachments/assets/1b09e3b5-f5e5-4d2f-9af3-55ba0a1c25ae)
 
 
@@ -190,7 +181,7 @@ Configure reserved IP addresses for devices like security camera that require st
 ```
 sh mac-address-table 
 ```
-Output:<br>
+Output:<br><br>
 ![{AA524F57-6646-4947-AC85-D7E5AE8B2C52}](https://github.com/user-attachments/assets/ae11ed75-4eed-4bca-b508-98caa9a5b6a1)
 
 > If `FastEthernet 0/1/3` is not showing try to ping it
@@ -198,7 +189,7 @@ Output:<br>
 ping 10.28.50.8
 sh mac-address-table 
 ```
-Output:<br>
+Output:<br><br>
 ![{D21BBD54-0AE4-4535-9195-866EA98FBFFF}](https://github.com/user-attachments/assets/89ed29db-32d0-41e8-a84f-c97223f22be5)
 > `FastEthernet 0/1/3` is now showing copy the mac address
 
@@ -211,7 +202,7 @@ ip dhcp pool SECURITYCAMERA
  default-router 10.28.50.1
 end
 ```
-Output:<br>
+Output:<br><br>
 ![{3C89A641-D974-47CA-B976-AF75FEE5443A}](https://github.com/user-attachments/assets/14d22e75-3780-421b-be35-f77989b10c42)
 
 Try to ping the camera IP on your Windows CMD 
@@ -223,7 +214,7 @@ If your PC is able to ping the camera try to open any browser and go to `10.28.5
 ```
 route add 10.28.0.0 mask 255.255.0.0 10.28.1.1
 ```
-Go to `10.28.50.8` and check if you can access the camera
+Go to `10.28.50.8` again and check if you can access the camera.
 
 ## ☎️ Task 9: Super Call Center Setup
 Configure telephony service and assign phones in the call center, ensuring each has a unique extension number.
