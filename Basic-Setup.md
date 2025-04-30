@@ -15,7 +15,7 @@ This table provides a detailed overview of the devices connected to the router a
 | Console     | Console Cable   | Console Cable to PC| <img src="https://github.com/user-attachments/assets/d130f8b7-338d-462f-86c1-c9cf659e95d7" width="150" height="100"> |
 
 
-## Change your Windows PC Ethernet IP manually
+## 🌐 Task 2 - Change your Windows PC Ethernet IP manually
 `Win + R` to open run command and enter `ncpa.cpl` then enter <br><br>
 ![{86C5C063-7B66-48D0-9447-3880105168E0}](https://github.com/user-attachments/assets/f62c64ef-285d-4615-8e09-1ea5ed1fc643)
 
@@ -25,7 +25,7 @@ Click `Ethernet > Properties > Internet Protocol Version 4 (TCP/IPv4)` <br> <br>
 `Default gateway: 10.28.1.1` <br> <br>
 ![{8C145EC3-58B3-4CC6-B4C7-BE4006522C41}](https://github.com/user-attachments/assets/ac2f22e3-defc-4f2e-9bc0-9df24f51b7c4)
 
-## Download Linphone
+## 📱 Task 3 - Download Linphone
 **For Android Devices:** <br><br>
 [Linphone for Android](https://play.google.com/store/apps/details?id=org.linphone&hl=en)<br><br>
 <img src=https://github.com/user-attachments/assets/d936482b-eeca-4a81-8acc-c89b936d89a7 height=700>
