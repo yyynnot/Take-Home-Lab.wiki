@@ -1,4 +1,9 @@
-# Basic Setup for Take Home Labs
+# ⚙️ Basic Setup for Rivan Home Labs
+
+This section provides the foundational steps to connect and configure hardware devices for your home lab network.
+
+---
+
 [![GitHub Stars](https://img.shields.io/github/stars/yyynnot/Take-Home-Lab.svg?style=social)](https://github.com/yyynnot/Take-Home-Lab/stargazers)
 
 ## 🔌 Task 1 - Device Configuration and Connection Setup
