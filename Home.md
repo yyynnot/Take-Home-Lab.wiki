@@ -217,7 +217,16 @@ route add 10.28.0.0 mask 255.255.0.0 10.28.1.1
 Go to `10.28.50.8` again and check if you can access the camera.
 
 ## ☎️ Task 9: Super Call Center Setup
-Configure telephony service and assign phones in the call center, ensuring each has a unique extension number.
+**Configure telephony service and assign phones in the call center, ensuring each has a unique extension number.** <br><br>
+First we need the MAC address of your IP Phone 
+```
+sh mac-address-table 
+```
+Output:<br><br>
+![{AA524F57-6646-4947-AC85-D7E5AE8B2C52}](https://github.com/user-attachments/assets/ae11ed75-4eed-4bca-b508-98caa9a5b6a1)<br>
+>The IP Phone MAC address is FastEthernet0/1/1 <br>
+>Edit the config below and input your IP Phone MAC address
+
 ```
 config t   
 no telephony-service
@@ -257,7 +266,7 @@ end
 ```
 > If its still not working Go to `Settings > Administrator Settings > Reset Settings > All Settings > Reset` then paste the command again <br>
 
-_**IVR (Interactive Voice Response) Commands**_
+**IVR (Interactive Voice Response) Commands**
 ```
 config t
 dial-peer voice 69 voip
@@ -301,7 +310,30 @@ application
 After configuring IVR dial `2869` for automated response
 
 ## 📱 Task 10 - Cellphone to IP Phone Connection
+> First we need the mac address of your mobile phone
+
+**For Android Devices:** <br><br>
+Go to **Settings > My Phone/About Phone**<br>
+<img><br>
+Scroll down and click on **More Information**
+<img><br>
+Select **Phone Information** and you can find your **WIFI MAC address**
+<img><br>
+
+
+
+**For Apple Devices:** <br><br>
+Go to **Settings > My Phone/About Phone**<br>
+<img><br>
+Scroll down and click on **More Information**
+<img><br>
+Select **Phone Information** and you can find your **WIFI MAC address**
+<img><br>
+
+
+
 Configure SIP settings to enable communication between mobile phones and IP phones.
+>Edit the config below and input your phone MAC address
 ```
 conf t
  voice service voip
