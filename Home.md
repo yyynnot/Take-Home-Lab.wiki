@@ -26,7 +26,7 @@ Use the `show power inline` command to check the power status of each port. This
 
 ### Example Output:
 
-```bash
+```
 CallCenter-28#show power inline
 PowerSupply   SlotNum.   Maximum   Allocated       Status
 -----------   --------   -------   ---------       ------
@@ -63,7 +63,7 @@ This improves:
 
 Set up VLANs to segment the network. Use the 'show vlan-switch' commands to verify VLANs. Create at least 4 VLANs for different network sections.
 
-```bash
+```
 config t
 vlan 1
 name default
@@ -83,7 +83,7 @@ Output: <br>
 ## 🔄 Task 5: LAN/Ethernet Ports to VLAN Assignment
 Assign Ethernet ports to specific VLANs for proper network organization. This includes both data and voice VLANs.
 
-```bash
+```
 config t
 interface FastEthernet0/1/1 
  switchport mode access
@@ -114,7 +114,7 @@ Output: <br>
 
 Create Switch Virtual Interfaces (SVIs) for each VLAN. These interfaces provide routing capability between VLANs.
 
-```bash
+```
 config t
 Int Vlan 1
  no shutdown
@@ -184,14 +184,14 @@ ip dhcp pool RIVANVOIP
 
 ## 🎥 Task 8: IP Camera Reserved IP
 Configure reserved IP addresses for devices like security camera that require static IPs.
-```bash
+```
 sh mac-address-table 
 ```
 Output:<br>
 ![{AA524F57-6646-4947-AC85-D7E5AE8B2C52}](https://github.com/user-attachments/assets/ae11ed75-4eed-4bca-b508-98caa9a5b6a1)
 
 > If `FastEthernet 0/1/3` is not showing try to ping it
-```bash
+```
 ping 10.28.50.8
 sh mac-address-table 
 ```
@@ -200,7 +200,7 @@ Output:<br>
 > `FastEthernet 0/1/3` is now showing copy the mac address
 
 Copy the mac address of IP Camera on port `FastEthernet 0/1/3` and paste it on client identifier on this code:
-```bash
+```
 config t
 ip dhcp pool SECURITYCAMERA
  host 10.28.50.8 255.255.255.0
@@ -217,14 +217,14 @@ ping 10.28.50.8
 ```
 If your PC is able to ping the camera try to open any browser and go to `10.28.50.8`
 >If you can ping the camera but cannot access the web GUI enter this on your CMD:
-```bash
+```
 route add 10.28.0.0 mask 255.255.0.0 10.28.1.1
 ```
 Go to `10.28.50.8` and check if you can access the camera
 
 ## ☎️ Task 9: Super Call Center Setup
 Configure telephony service and assign phones in the call center, ensuring each has a unique extension number.
-```bash
+```
 config t   
 no telephony-service
 telephony-service
@@ -261,8 +261,9 @@ Ephone 1
   restart
 end
 ```
-> If its still not working Go to `Settings > Administrator Settings > Reset Settings > All Settings > Reset` then paste the command again
-After getting your phone number proceed to IVR (Interactive Voice Response)
+> If its still not working Go to `Settings > Administrator Settings > Reset Settings > All Settings > Reset` then paste the command again <br>
+
+_**IVR (Interactive Voice Response) Commands**_
 ```
 config t
 dial-peer voice 69 voip
@@ -302,10 +303,12 @@ application
   param queue-manager-debugs 1
   param number-of-hunt-grps 4
 ```
-Go to your IP Phone and dial `2869` to see if automated response will work. 
+
+After configuring IVR dial `2869` for automated response
+
 ## 📱 Task 10 - Cellphone to IP Phone Connection
 Configure SIP settings to enable communication between mobile phones and IP phones.
-```bash
+```
 conf t
  voice service voip
   allow-connections h323 to sip
