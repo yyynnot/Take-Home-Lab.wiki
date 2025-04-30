@@ -4,7 +4,7 @@
 
 Before configuring your devices, ensure all hardware is connected correctly. Refer to the Cabling Instructions PDF for step-by-step guidance on connecting IP Phones, Cameras, and Wireless APs to the appropriate ports. Once everything is set up, power on the devices and proceed with the configuration.
 
-[Basic Setup Guide](BasicSetup.md)
+[Basic Setup](BasicSetup.md)
 
 ## 🔧 Task 2: Access console using SecureCRT
 Open SecureCRT and click the quick connect button 
@@ -176,6 +176,17 @@ end
 Output:<br>
 ![{3C89A641-D974-47CA-B976-AF75FEE5443A}](https://github.com/user-attachments/assets/14d22e75-3780-421b-be35-f77989b10c42)
 
+Try to ping the camera IP on your Windows CMD 
+```powershell
+ping 10.28.50.8
+```
+If your PC is able to ping the camera try to open any browser and go to `10.28.50.8`
+>If you can ping the camera but cannot access the web GUI enter this on your CMD:
+```bash
+route add 10.28.0.0 mask 255.255.0.0 10.28.1.1
+```
+Go to `10.28.50.8` and check if you can access the camera
+
 ## ☎️ Task 9: Super Call Center Setup
 Configure telephony service and assign phones in the call center, ensuring each has a unique extension number.
 ```bash
@@ -216,11 +227,49 @@ Ephone 1
 end
 ```
 > If its still not working Go to `Settings > Administrator Settings > Reset Settings > All Settings > Reset` then paste the command again
-
+After getting your phone number proceed to IVR (Interactive Voice Response)
+```
+config t
+dial-peer voice 69 voip
+ service rivanaa out-bound
+ destination-pattern 2869 #this is the number to dial to talk to IVR
+ session target ipv4:10.28.100.1
+ incoming called-number 2869
+ dtmf-relay h245-alphanumeric
+ codec g711ulaw
+ no vad
+!
+telephony-service
+ moh "flash:/en_bacd_music_on_hold.au" #on hold music 
+!
+application
+ service rivanaa flash:app-b-acd-aa-3.0.0.2.tcl
+  paramspace english index 1        
+  param number-of-hunt-grps 2
+  param dial-by-extension-option 8
+  param handoff-string rivanaa
+  param welcome-prompt flash:en_bacd_welcome.au
+  paramspace english language en
+  param call-retry-timer 15
+  param service-name rivanqueue
+  paramspace english location flash:
+  param second-greeting-time 60
+  param max-time-vm-retry 2
+  param voice-mail 1234
+  param max-time-call-retry 700
+  param aa-pilot 2869
+ service rivanqueue flash:app-b-acd-3.0.0.2.tcl
+  param queue-len 15
+  param aa-hunt1 2800
+  param aa-hunt2 2877
+  param aa-hunt3 2801
+  param aa-hunt4 2833
+  param queue-manager-debugs 1
+  param number-of-hunt-grps 4
+```
+Go to your IP Phone and dial `2869` to see if automated response will work. 
 ## 📱 Task 10 - Cellphone to IP Phone Connection
 Configure SIP settings to enable communication between mobile phones and IP phones.
-> Before proceeding do this first
-> [SIP Guide](Linphone.md)
 ```bash
 conf t
  voice service voip
@@ -256,4 +305,7 @@ conf t
     username 2823 password 2823
     codec g711ulaw
 ```
+
+Use this SIP Guide to dial or call the IP phone from your mobile device.<br>
+**[SIP Guide](https://github.com/yyynnot/Take-Home-Lab/wiki/Linphone)**
 ---
