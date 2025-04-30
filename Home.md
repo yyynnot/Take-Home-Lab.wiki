@@ -45,6 +45,22 @@ Fa0/1/7     auto     Unknown  Off        0.000 Watts
 ```
 ## 🌐 Task 4: VLAN Checking and Configuration
 
+###📌 Objective
+
+To understand the purpose of VLANs in enterprise and home network environments, and perform VLAN creation and verification using Cisco CLI commands.
+
+---
+
+### 💡 Why Do Companies Need VLANs?
+
+> **Virtual LANs (VLANs)** allow organizations to segment a physical network into multiple logical networks.  
+This improves:
+- **Security** – Isolates sensitive data traffic (e.g., VoIP or video streams)
+- **Performance** – Reduces broadcast domains, improving network efficiency
+- **Manageability** – Simplifies network management through logical grouping
+
+---
+
 Set up VLANs to segment the network. Use the 'show vlan-switch' commands to verify VLANs. Create at least 4 VLANs for different network sections.
 
 ```bash
@@ -90,6 +106,12 @@ Output: <br>
 
 ## 🖧 Task 6: Switch VLAN Interface (SVI)
 Create Switch Virtual Interfaces (SVIs) for each VLAN. These interfaces provide routing capability between VLANs.
+### 📖 Concept Overview
+
+- **VLANs** act like **folders** that logically separate different types of traffic.
+- **SVIs** act like **names for those folders** to help the switch identify and route between them.
+- Each VLAN should have a corresponding SVI with an IP address for network management and Layer 3 communication.
+
 ```bash
 config t
 Int Vlan 1
@@ -117,7 +139,17 @@ Output: <br>
 
 ## 🖥️ Task 7: Prepare the DHCP Server
 Set up DHCP pools for different VLANs and configure exclusions for reserved IPs.
-```bash
+### 💡 What is DHCP?
+
+> **DHCP (Dynamic Host Configuration Protocol)** is a network protocol that automatically assigns IP addresses, subnet masks, default gateways, and other configuration information to devices on a network.
+
+### ✅ Why DHCP is Important?
+
+- **Automation**: Reduces manual IP configuration errors.
+- **Efficiency**: Saves time in large environments.
+- **Centralized Management**: All IP assignments can be managed from one DHCP server.
+- **Dynamic Allocation**: IPs are reused when devices disconnect.
+```
 config t
 ip dhcp Excluded-address 10.28.1.1 10.28.1.100
 ip dhcp Excluded-address 10.28.10.1 10.28.10.100
