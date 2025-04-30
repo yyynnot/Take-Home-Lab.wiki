@@ -23,11 +23,14 @@ For Port select the `USB-SERIAL` and `9600` Baud rate
 
 Use the `show power inline` command to check the power status of each port. This is important for verifying that devices like IP phones and cameras are receiving Power over Ethernet (PoE).
 
+```
+show power inline
+```
 
 ### Example Output:
 
 ```
-CallCenter-28#show power inline
+CallCenter-28#
 PowerSupply   SlotNum.   Maximum   Allocated       Status
 -----------   --------   -------   ---------       ------
 INT-PS           0        88.000    28.800          PS GOOD
@@ -343,5 +346,6 @@ conf t
     username 2823 password 2823
     codec g711ulaw
 ```
->Use this SIP Guide to dial or call the IP phone from your mobile device.<br>
-**[SIP Guide](https://github.com/yyynnot/Take-Home-Lab/wiki/Linphone)**
+---
+>Use the SIP Guide below to learn how to make calls to the IP phone from your mobile device.<br>
+**[Access the SIP Guide](https://github.com/yyynnot/Take-Home-Lab/wiki/Linphone)**
