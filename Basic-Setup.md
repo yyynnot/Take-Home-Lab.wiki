@@ -1,4 +1,5 @@
 # Basic Setup for Take Home Labs
+[![GitHub Stars](https://img.shields.io/github/stars/yyynnot/Take-Home-Lab.svg?style=social)](https://github.com/yyynnot/Take-Home-Lab/stargazers)
 
 ## 🔌 Task 1 - Device Configuration and Connection Setup
 Below is a diagram showing the connection setup:
