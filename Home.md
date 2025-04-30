@@ -1,4 +1,5 @@
 # Rivan Home Labs Configuration
+[![GitHub Stars](https://img.shields.io/github/stars/yyynnot/Take-Home-Lab.svg?style=social)](https://github.com/yyynnot/Take-Home-Lab/stargazers)
 
 ## 🛠️ Task 1: Setup & Cable Management
 
