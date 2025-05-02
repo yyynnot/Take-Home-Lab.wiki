@@ -334,7 +334,7 @@ application
 
 After configuring IVR dial `2869` for automated response
 
-## 📱 Task 10 - Cellphone to IP Phone Connection
+## 📱 Task 11 - Cellphone to IP Phone Connection
 Configure SIP settings to enable communication between mobile phones and IP phones.
 > First we need the mac address of your mobile phone
 
@@ -405,7 +405,7 @@ conf t
 ```
 ---
 
-## 📱 Task 11 - Download Linphone
+## 📱 Task 12 - Download Linphone
 **For Android Devices:** <br><br>
 [Linphone for Android](https://play.google.com/store/apps/details?id=org.linphone&hl=en)<br><br>
 <img src=https://github.com/user-attachments/assets/d936482b-eeca-4a81-8acc-c89b936d89a7 height=700>
@@ -414,7 +414,7 @@ conf t
 [Linphone for Apple](https://apps.apple.com/us/app/linphone/id360065638)<br><br>
 <img src=https://github.com/user-attachments/assets/6565a602-1bdc-4336-8c05-ce7457b8d31f height=700>
 
-## 📶 Task 12 - WIFI Setup using Python
+## 📶 Task 13 - WIFI Setup using Python
 Automate your wireless access point setup by using a Python script to configure SSID, password, and VLAN tagging through `netmiko`.
 > Before proceeding, ensure that Python is installed on your PC. <br>
 > If you don't have Python installed, follow this tutorial: <a href="https://www.geeksforgeeks.org/how-to-install-python-on-windows/" target="_blank">How to install Python on Windows</a>
@@ -454,7 +454,7 @@ Now, use your mobile phone to connect to the network. Look for the Wi-Fi network
 ---
 
 
-## 📱 Task 13 - Linphone Setup and Configuration
+## 📱 Task 14 - Linphone Setup and Configuration
 >Before proceeding, ensure that you have completed Task 10 and 11, which involves setting up your SIP account and downloading Linphone, which is required for this step.<br>
 
 After connecting to the access point, open the Linphone app on your mobile device. In the app, select the option to use a SIP account. Once configured, you can now make calls between your mobile phone and your IP phone seamlessly. <br>
