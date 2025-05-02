@@ -404,5 +404,82 @@ conf t
     codec g711ulaw
 ```
 ---
->Use the Linphone Guide below to learn how to call the IP phone from your mobile device.<br>
-**[Access the Linphone Guide](https://github.com/yyynnot/Take-Home-Lab/wiki/Linphone)**
+
+## 📱 Task 11 - Download Linphone
+**For Android Devices:** <br><br>
+[Linphone for Android](https://play.google.com/store/apps/details?id=org.linphone&hl=en)<br><br>
+<img src=https://github.com/user-attachments/assets/d936482b-eeca-4a81-8acc-c89b936d89a7 height=700>
+
+**For Apple/IOS Devices:**<br><br>
+[Linphone for Apple](https://apps.apple.com/us/app/linphone/id360065638)<br><br>
+<img src=https://github.com/user-attachments/assets/6565a602-1bdc-4336-8c05-ce7457b8d31f height=700>
+
+## 📶 Task 12 - WIFI Setup using Python
+Automate your wireless access point setup by using a Python script to configure SSID, password, and VLAN tagging through `netmiko`.
+> Before proceeding, ensure that Python is installed on your PC. <br>
+> If you don't have Python installed, follow this tutorial: <a href="https://www.geeksforgeeks.org/how-to-install-python-on-windows/" target="_blank">How to install Python on Windows</a>
+
+We need to install the `netmiko` Python module using the following command:
+```bash
+python -m pip install netmiko
+```
+or 
+```bash
+py -m pip install netmiko
+```
+
+After installing Netmiko, open the terminal on your PC and try pinging your Access Point at `10.28.10.3`.
+```bash
+ping 10.28.10.3
+```
+Output: <br><br>
+![{B74A5D42-459C-4342-A050-D875B6FE57B7}](https://github.com/user-attachments/assets/e52b69e4-b40f-4cbd-9792-98aadfc0f1b2)<br><br>
+If the ping is successful, it means your PC is connected to the Access Point.
+
+Next, open the Command Prompt (CMD) on your PC, then copy and paste the following command to download the Python script from the repository:
+```
+git clone https://github.com/magdeil/autowifi.git
+```
+Open Visual Studio Code, then go to the autowifi folder. Inside that folder, find and open the file named `autoAP-jsn.json`.
+Once it's open, you can update the `ssid` and `wifi-pass` values with your own Wi-Fi details.
+However, if the default values work for you, you can leave them as they are. <br><br>
+![{FA25CC70-1A82-4F84-97B4-4D75D0EC9C15}](https://github.com/user-attachments/assets/3cae10a3-fd5a-4785-a20f-e5733bae147b)<br><br>
+Next, run `autowifi-jsn.py`. <br><br>
+<img src=https://github.com/user-attachments/assets/fd285666-da87-446f-b9b9-faf7b35cac4e width=1000><br><br>
+The terminal should look like this if there are no errors and everything is working: <br><br>
+![{19290986-AC25-47B9-BB95-AAE0CF3A7C47}](https://github.com/user-attachments/assets/cc419e22-1f70-497f-9321-c23c7099379a) <br><br>
+Now, use your mobile phone to connect to the network. Look for the Wi-Fi network name (SSID) you set earlier and connect to it. <br><br>
+<img src=https://github.com/user-attachments/assets/3ea17b8b-6b0b-4a54-8e4a-df8040089203 width="400"><br><br>
+
+---
+
+
+## 📱 Task 13 - Linphone Setup and Configuration
+>Before proceeding, ensure that you have completed Task 10 and 11, which involves setting up your SIP account and downloading Linphone, which is required for this step.<br>
+
+After connecting to the access point, open the Linphone app on your mobile device. In the app, select the option to use a SIP account. Once configured, you can now make calls between your mobile phone and your IP phone seamlessly. <br>
+
+In Linphone, choose the option to use a SIP account.<br><br>
+<img src=https://github.com/user-attachments/assets/d1123b3d-891d-42ad-80b6-c22ebe466c38 width=400><br><br>
+Enter the following details and click **Login**<br>
+>Username: `2823`<br>
+>Password: `2823`<br>
+>Domain: `10.28.1.1` (Your Router IP)<br>
+>Transport: `UDP` 
+
+<br>
+<img src=https://github.com/user-attachments/assets/b7f342a9-2acb-4549-a240-a7c1b5a280da width=400><br>
+
+Wait for it to show connected <br><br>
+<img src=https://github.com/user-attachments/assets/83b852d6-2c37-42e4-acba-c199da8507d0 width=400><br>
+
+Once its connected try to dial your IP Phone `2888`<br><br>
+<img src=https://github.com/user-attachments/assets/6e118f1c-e0d0-41cf-a728-f5b17c51b189 width=400><br>
+
+You can now make calls between your mobile phone and your IP phone<br><br>
+<img src=https://github.com/user-attachments/assets/51668ea4-8720-4206-ab74-5b956021cd58 width=400><br>
+
+IP Phone ringing: <br><br>
+<img src=https://github.com/user-attachments/assets/591beae5-a667-4635-89e9-0bd61edbe23a width=400><br>
+
+---
