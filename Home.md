@@ -397,7 +397,7 @@ conf t
    name 2824
 !
   voice register pool 1
-    id mac ____.____.____ #enter your mobile phone mac address
+    id mac ____.____.____ !enter your mobile phone mac address
     number 1 dn 1
     dtmf-relay sip-notify
     username 2823 password 2823
