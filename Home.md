@@ -1,17 +1,37 @@
-# Rivan Home Labs Configuration
+# ⚙️ Rivan Home Labs Configuration
 A step-by-step guide for setting up and configuring a home lab network, including IP phones, access points, security cameras, and automation scripts.
 
 ---
 
 [![GitHub Stars](https://img.shields.io/github/stars/yyynnot/Take-Home-Lab.svg?style=social)](https://github.com/yyynnot/Take-Home-Lab/stargazers)
 
-## 🛠️ Task 1: Setup & Cable Management
+## 🔌 Task 1 - Device Configuration and Connection Setup
+Below is a diagram showing the connection setup:
 
-Before configuring your devices, ensure all hardware is connected correctly. Refer to the Cabling Instructions PDF for step-by-step guidance on connecting IP Phones, Cameras, and Wireless APs to the appropriate ports. Once everything is set up, power on the devices and proceed with the configuration.
+![{5802C41E-B0D1-43ED-A2B7-9B83F70A6C26}](https://github.com/user-attachments/assets/1f579574-5384-4dbb-9df6-c0973ae0af26)
 
-[Basic Setup](https://github.com/yyynnot/Take-Home-Lab/wiki/Basic-Setup)
+This table provides a detailed overview of the devices connected to the router along with their respective ports, device types, and descriptions.
+| Switch Port | Device Type     | Description        | Image                                |
+|-------------|-----------------|--------------------|--------------------------------------|
+| 0/1/1       | IP Phone        | Cisco IP Phone     | <img src="https://github.com/user-attachments/assets/86502828-cd0f-484c-916d-636870ab9a11" width="150" height="100"> |
+| 0/1/3       | IP Camera       | Security Camera    | <img src="https://github.com/user-attachments/assets/69434466-979c-4488-8c11-e1983d3d108b" width="150" height="100"> |
+| 0/1/5       | Access Point    | Wireless AP        | <img src="https://github.com/user-attachments/assets/58fbc216-ae27-401b-891d-1239e80b4a95" width="150" height="100"> |
+| 0/1/7       | PC              | UDP Cable to PC    | <img src="https://github.com/user-attachments/assets/4f45d0d8-6544-4692-a042-7e89f30f1350" width="150" height="100"> |
+| Console     | Console Cable   | Console Cable to PC| <img src="https://github.com/user-attachments/assets/d130f8b7-338d-462f-86c1-c9cf659e95d7" width="150" height="100"> |
 
-## 🔧 Task 2: Access console using SecureCRT
+## 🌐 Task 2 - Change your Windows PC Ethernet IP manually
+`Win + R` to open run command and enter `ncpa.cpl` then enter <br><br>
+![{86C5C063-7B66-48D0-9447-3880105168E0}](https://github.com/user-attachments/assets/f62c64ef-285d-4615-8e09-1ea5ed1fc643)
+
+Click `Ethernet > Properties > Internet Protocol Version 4 (TCP/IPv4)` <br> <br>
+>IP address: 10.28.1.10 <br>
+>Subnet mask: 255.255.255.0 <br>
+>Default gateway: 10.28.1.1 <br>
+
+<br>
+<img src="https://github.com/user-attachments/assets/ac2f22e3-defc-4f2e-9bc0-9df24f51b7c4">
+
+## 🔧 Task 3: Access console using SecureCRT
 Open SecureCRT and click the quick connect button 
 <br><br>
 <img src=https://github.com/user-attachments/assets/b9db7d7d-1623-4759-b294-cb7664901495 width="400">
@@ -24,7 +44,7 @@ For Port select the `USB-SERIAL` and `9600` Baud rate
 <br><br>
 ![image](https://github.com/user-attachments/assets/8813ba8d-b855-46e1-b7c8-7121ee029112)
 
-## ⚡ Task 3: Check Power Inline Status
+## ⚡ Task 4: Check Power Inline Status
 
 Use the `show power inline` command to check the power status of each port. This is important for verifying that devices like IP phones and cameras are receiving Power over Ethernet (PoE).
 
@@ -49,7 +69,7 @@ Fa0/1/5     auto     IEEE-4   On         15.400 Watts
 Fa0/1/6     auto     Unknown  Off        0.000 Watts  
 Fa0/1/7     auto     Unknown  Off        0.000 Watts
 ```
-## 🌐 Task 4: VLAN Checking and Configuration
+## 🌐 Task 5: VLAN Checking and Configuration
 **💡 Why Do Companies Need VLANs?**
 >Virtual LANs (VLANs) allow organizations to segment a physical network into multiple logical networks. <br>
 
@@ -79,7 +99,7 @@ Output: <br><br>
 ![{4BDFCEDC-7687-4E9D-BF20-47B11402F62A}](https://github.com/user-attachments/assets/2f87713b-3373-4746-8546-a0c390f12e6e)
 
 
-## 🔄 Task 5: LAN/Ethernet Ports to VLAN Assignment
+## 🔄 Task 6: LAN/Ethernet Ports to VLAN Assignment
 Assign Ethernet ports to specific VLANs for proper network organization. This includes both data and voice VLANs.
 
 ```
@@ -103,7 +123,7 @@ Output: <br><br>
 ![{A37D31FC-C077-43CB-B2D9-B351CDE2ADC5}](https://github.com/user-attachments/assets/23b1109c-6970-4dd5-ba00-3d11f95373df)
 
 
-## 🖧 Task 6: Switch VLAN Interface (SVI)
+## 🖧 Task 7: Switch VLAN Interface (SVI)
 
 **📖 Concept Overview**
 
@@ -138,7 +158,7 @@ Output: <br><br>
 ![{E1245459-4A41-4E80-ACD2-EFDA11F5B58D}](https://github.com/user-attachments/assets/1b09e3b5-f5e5-4d2f-9af3-55ba0a1c25ae)
 
 
-## 🖥️ Task 7: Prepare the DHCP Server
+## 🖥️ Task 8: Prepare the DHCP Server
 **💡 What is DHCP?**
 
 > **DHCP (Dynamic Host Configuration Protocol)** is a network protocol that automatically assigns IP addresses, subnet masks, default gateways, and other configuration information to devices on a network.
@@ -181,7 +201,7 @@ ip dhcp pool RIVANVOIP
    end
 ```
 
-## 🎥 Task 8: IP Camera Reserved IP
+## 🎥 Task 9: IP Camera Reserved IP
 Configure reserved IP addresses for devices like security camera that require static IPs.
 ```
 sh mac-address-table 
@@ -203,7 +223,7 @@ Copy the mac address of IP Camera on port `FastEthernet 0/1/3` and paste it on c
 config t
 ip dhcp pool SECURITYCAMERA
  host 10.28.50.8 255.255.255.0
- client-identifier ____.____.____ #change to mac address of IP Camera (FastEthernet 0/1/3)
+ client-identifier ____.____.____ !change to mac address of IP Camera (FastEthernet 0/1/3)
  default-router 10.28.50.1
 end
 ```
@@ -221,7 +241,7 @@ route add 10.28.0.0 mask 255.255.0.0 10.28.1.1
 ```
 Go to `10.28.50.8` again and check if you can access the camera.
 
-## ☎️ Task 9: Super Call Center Setup
+## ☎️ Task 10: Super Call Center Setup
 **Configure telephony service and assign phones in the call center, ensuring each has a unique extension number.** <br><br>
 First we need the MAC address of your IP Phone 
 ```
@@ -263,7 +283,7 @@ ephone-dn 8
 ephone-dn 10
  number 2898
 Ephone 1
-  Mac-address ____.____.____ #change to mac address of IP Phone (FastEthernet 0/1/1)
+  Mac-address ____.____.____ !change to mac address of IP Phone (FastEthernet 0/1/1)
   type 8945
   button 1:8 2:7 3:6 4:5
   restart
@@ -284,7 +304,7 @@ dial-peer voice 69 voip
  no vad
 !
 telephony-service
- moh "flash:/en_bacd_music_on_hold.au" #on hold music 
+ moh "flash:/en_bacd_music_on_hold.au" !on hold music 
 !
 application
  service rivanaa flash:app-b-acd-aa-3.0.0.2.tcl
